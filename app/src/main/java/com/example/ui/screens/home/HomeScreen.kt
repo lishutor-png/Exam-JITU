@@ -378,10 +378,10 @@ private fun HomeHeroHeader() {
                 border = BorderStroke(1.dp, brand.headerContent.copy(alpha = 0.28f))
             ) {
                 Box(
-                    modifier = Modifier.padding(8.dp),
+                    modifier = Modifier.padding(4.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    ExamGuardLogo(size = 58.dp)
+                    ExamGuardLogo(size = 64.dp)
                 }
             }
 

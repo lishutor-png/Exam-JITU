@@ -4,35 +4,23 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Shield outline -->
+    <!-- Shield outline matching ic_exam_jitu_logo -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#000000"
-        android:strokeWidth="5"
+        android:strokeWidth="4.5"
         android:strokeLineJoin="round"
-        android:pathData="M54,23L79,33V52C79,67.5 68.2,80.5 54,85C39.8,80.5 29,67.5 29,52V33L54,23Z" />
-    <!-- Geometric 1 (JI) -->
+        android:pathData="M54,26L76.5,34.2V52.4C76.5,66.4 66.8,76.8 54,81.4C41.2,76.8 31.5,66.4 31.5,52.4V34.2L54,26Z" />
+    <!-- Geometric "1" -->
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#000000"
-        android:strokeWidth="5"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M39,43.5L44,39.5V62.5M38.5,62.5H49" />
-    <!-- Geometric 7 (TU) -->
+        android:fillColor="#000000"
+        android:pathData="M41.2,45.5L41.2,49.0L45.1,46.8L45.1,63.2L49.4,63.2L49.4,41.0L45.9,41.0Z" />
+    <!-- Geometric "7" -->
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#000000"
-        android:strokeWidth="5"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M53.5,39.5H68.5L57.5,62.5" />
+        android:fillColor="#000000"
+        android:pathData="M53.0,41.0L66.8,41.0L66.8,44.9L58.1,63.2L53.5,63.2L61.5,45.1L53.0,45.1Z" />
     <!-- Checkmark accent -->
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#000000"
-        android:strokeWidth="5"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M64,74L70.5,80.5L83,66" />
+        android:fillColor="#000000"
+        android:pathData="M65.8,73.2L67.8,71.2L70.0,73.4L75.0,67.8L77.0,69.8L70.0,77.5Z" />
 </vector>
